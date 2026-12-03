@@ -1,0 +1,77 @@
+{
+  "alpha": 0.05,
+  "seed_start": 20261028,
+  "repeats": 100,
+  "offline_budgets": {
+    "ppe": 268,
+    "rmbench": 132,
+    "rewardbench2": 357
+  },
+  "domain_shift_budgets": {
+    "ppe": 259,
+    "rmbench": 134
+  },
+  "experiments": {
+    "main": {
+      "datasets": [
+        "ppe",
+        "rmbench",
+        "rewardbench2"
+      ],
+      "methods": [
+        "jev",
+        "deepseek",
+        "fixed_cascade",
+        "selective_jev",
+        "selective_deepseek",
+        "at",
+        "cse",
+        "scope",
+        "jasco"
+      ]
+    },
+    "domain_shift": {
+      "datasets": [
+        "ppe",
+        "rmbench"
+      ],
+      "methods": [
+        "cse",
+        "scope",
+        "jasco"
+      ]
+    },
+    "confidence": {
+      "datasets": [
+        "ppe"
+      ],
+      "methods": [
+        "without_calibration",
+        "spread",
+        "noise"
+      ]
+    },
+    "threshold": {
+      "datasets": [
+        "ppe"
+      ],
+      "methods": [
+        "fixed_jev",
+        "fixed_strong",
+        "fixed_thresholds"
+      ]
+    },
+    "audit": {
+      "datasets": [
+        "ppe"
+      ],
+      "methods": [
+        "audit_0",
+        "audit_5",
+        "audit_10",
+        "smooth",
+        "audit_all"
+      ]
+    }
+  }
+}
